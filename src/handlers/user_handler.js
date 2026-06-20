@@ -48,7 +48,7 @@ const getUserById = async (req,res) => {
 const updateUser = async (req,res) => {
     try {
         const user = await userService.updateUser(req.params.id,req.body);
-        res.status(301).json({
+        res.status(200).json({
             sucess: true,
             data: user
         });
